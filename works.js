@@ -43,14 +43,14 @@ const WORKS = (() => {
     const B = 1.2, n = floor(t / B), u = t - n * B, cy = H / 2;
     if (n === 0) {
       fill(c, C.tomato, W, H); c.fillStyle = C.ink;
-      const L = letters(c, 'HƏR', 760);
+      const L = letters(c, 'MAKE', 760);
       L.list.forEach((l, i) => {
         const p = out(seg(u, i * 0.09, 0.5 + i * 0.09)), q = seg(u, 1.0, 1.2) ** 3;
         c.fillText(l.ch, 120 + l.x, cy + L.cap / 2 + (1 - p) * H - q * H);
       });
     } else if (n === 1) {
       fill(c, C.ink, W, H); c.fillStyle = C.paper;
-      const p = out(seg(u, 0, 0.6)), L = letters(c, 'KADR', 600);
+      const p = out(seg(u, 0, 0.6)), L = letters(c, 'FRAMES', 600);
       c.save(); c.translate(W / 2, cy); c.scale(lerp(1.9, 1, p), lerp(1.9, 1, p));
       c.globalAlpha = p; L.list.forEach((l) => c.fillText(l.ch, l.x - 300, L.cap / 2)); c.restore();
       c.strokeStyle = C.lime; c.lineWidth = 9;
@@ -61,7 +61,7 @@ const WORKS = (() => {
       });
     } else if (n === 2) {
       fill(c, C.lime, W, H);
-      const L = letters(c, 'HƏRƏKƏT', 860), p = out(seg(u, 0, 0.75));
+      const L = letters(c, 'MOVE', 860), p = out(seg(u, 0, 0.75));
       for (let g = 7; g >= 0; g--) {
         c.globalAlpha = g ? 0.12 * (1 - p * 0.9) : 1; c.fillStyle = g ? C.blue : C.ink;
         L.list.forEach((l, i) => {
@@ -72,7 +72,7 @@ const WORKS = (() => {
       c.globalAlpha = 1; c.fillStyle = C.ink; c.fillRect(70, cy + L.cap / 2 + 36, 860 * io(seg(u, 0.35, 0.95)), 12);
     } else {
       fill(c, C.blue, W, H);
-      const L = letters(c, 'EDİR', 780), p = back(seg(u, 0, 0.6)), step = L.cap * 1.42 * p;
+      const L = letters(c, 'REPEAT', 780), p = back(seg(u, 0, 0.6)), step = L.cap * 1.42 * p;
       for (const r of [-2, 2, -1, 1, 0]) {
         c.fillStyle = r ? C.paper : C.lime; c.globalAlpha = r ? (abs(r) === 1 ? 0.5 : 0.22) : 1;
         L.list.forEach((l) => c.fillText(l.ch, 110 + l.x, cy + L.cap / 2 + r * step));
@@ -82,8 +82,8 @@ const WORKS = (() => {
 
   // ---------- 2. Bildirişlər
   const NOTES = [
-    ['Aysel', 'Bilet aldım, şənbə uçuruq!', C.tomato], ['Hava', 'Lissabon: 24°, günəşli', '#FFB020'],
-    ['Təqvim', 'Dizayn görüşü, 15 dəqiqəyə', C.blue], ['Elvin', 'Yeni videoya bax, əla alınıb', '#12A36B'],
+    ['Maya', 'Booked it, we fly Saturday!', C.tomato], ['Weather', 'Lisbon: 24°, sunny', '#FFB020'],
+    ['Calendar', 'Design review in 15 min', C.blue], ['Leo', 'The new video looks great', '#12A36B'],
   ];
   function notes(c, t, W, H) {
     fill(c, C.pink, W, H);
@@ -111,7 +111,7 @@ const WORKS = (() => {
   // ---------- 3. Elastik şrift
   function stretch(c, t, W, H) {
     fill(c, C.green, W, H);
-    const word = [...'AVROPA'], rows = 5, pad = 36, gap = 14, a = (t / 5) * TAU;
+    const word = [...'EUROPE'], rows = 5, pad = 36, gap = 14, a = (t / 5) * TAU;
     const hs = Array.from({ length: rows }, (_, r) => 1 + 0.62 * sin(a + r * 1.25)), hsum = hs.reduce((x, y) => x + y);
     let y = pad; const availH = H - pad * 2 - gap * (rows - 1);
     font(c, 200, 900, true); c.textAlign = 'left'; c.textBaseline = 'alphabetic';
@@ -147,9 +147,9 @@ const WORKS = (() => {
   function chart(c, t, W, H) {
     fill(c, C.paper, W, H);
     const g = io(seg(t, 0.2, 2.6)) * (1 - io(seg(t, 5.3, 6.1)));
-    c.fillStyle = '#5a5f69'; font(c, 44, 500); text(c, 'Aylıq baxış', 80, 130);
+    c.fillStyle = '#5a5f69'; font(c, 44, 500); text(c, 'Monthly views', 80, 130);
     c.fillStyle = C.ink; font(c, 168, 800, true);
-    text(c, Math.round(128400 * g).toString().replace(/\B(?=(\d{3})+$)/g, ' '), 72, 290);
+    text(c, Math.round(128400 * g).toString().replace(/\B(?=(\d{3})+$)/g, ','), 72, 290);
     const x0 = 80, w = (W - 160 - 11 * 16) / 12, base = H - 130, mh = 690;
     BARS.forEach((v, i) => {
       const p = back(seg(t, 0.2 + i * 0.12, 1.2 + i * 0.12)) * (1 - io(seg(t, 5.2 + i * 0.03, 5.8 + i * 0.03)));
@@ -157,11 +157,11 @@ const WORKS = (() => {
       c.fillStyle = i === 11 ? C.tomato : C.blue; c.globalAlpha = i === 11 ? 1 : 0.25 + 0.75 * (i / 11);
       box(c, x, base - h, w, h, 14);
     });
-    c.globalAlpha = 1; c.fillStyle = '#5a5f69'; font(c, 36, 500); text(c, 'Yanvar', 80, H - 62); text(c, 'Dekabr', W - 80, H - 62, 'right');
+    c.globalAlpha = 1; c.fillStyle = '#5a5f69'; font(c, 36, 500); text(c, 'January', 80, H - 62); text(c, 'December', W - 80, H - 62, 'right');
   }
 
   // ---------- 6. Qlobus
-  const CITY = { Bakı: [40.4, 49.9], İstanbul: [41, 29], Berlin: [52.5, 13.4], Roma: [41.9, 12.5], Paris: [48.9, 2.35], Madrid: [40.4, -3.7], London: [51.5, -0.1], Stokholm: [59.3, 18.1] };
+  const CITY = { Baku: [40.4, 49.9], Istanbul: [41, 29], Berlin: [52.5, 13.4], Rome: [41.9, 12.5], Paris: [48.9, 2.35], Madrid: [40.4, -3.7], London: [51.5, -0.1], Stockholm: [59.3, 18.1] };
   const vec = (la, lo) => { la *= PI / 180; lo *= PI / 180; return [cos(la) * sin(lo), sin(la), cos(la) * cos(lo)]; };
   function globe(c, t, W, H) {
     fill(c, C.ink, W, H);
@@ -178,7 +178,7 @@ const WORKS = (() => {
       for (let k = 0; k < n; k++) { const [x, y, z] = proj(vec(la, (k / n) * 360)); if (z > 0 && y < H + 5) { c.globalAlpha = 0.15 + 0.5 * z; circle(c, x, y, 2.6); } }
     }
     c.globalAlpha = 1; c.lineCap = 'round';
-    const A = vec(...CITY.Bakı);
+    const A = vec(...CITY.Baku);
     Object.entries(CITY).forEach(([name, ll], i) => {
       const B = vec(...ll);
       if (i) {
@@ -198,7 +198,7 @@ const WORKS = (() => {
       const a = i ? back(seg(t, 1.7 + i * 0.55, 2.1 + i * 0.55)) * (1 - seg(t, 9.2, 9.7)) : 1, [x, y] = proj(B);
       if (a > 0) {
         c.fillStyle = '#fff'; circle(c, x, y, (i ? 9 : 14) * a); c.globalAlpha = clamp(a); font(c, i ? 32 : 44, 700);
-        const left = ['London', 'Paris', 'Madrid'].includes(name); const tx = x + (left ? -20 : 20), ty = y + (name === 'Paris' ? 30 : name === 'London' ? 2 : name === 'İstanbul' ? 42 : i ? 12 : 54);
+        const left = ['London', 'Paris', 'Madrid'].includes(name); const tx = x + (left ? -20 : 20), ty = y + (name === 'Paris' ? 30 : name === 'London' ? 2 : name === 'Istanbul' ? 42 : i ? 12 : 54);
         c.textAlign = left ? 'right' : 'left'; c.lineJoin = 'round'; c.lineWidth = 10; c.strokeStyle = '#1d2673'; c.strokeText(name, tx, ty); c.fillText(name, tx, ty); c.globalAlpha = 1;
       }
     });
@@ -241,7 +241,7 @@ const WORKS = (() => {
   }
 
   // ---------- 9. Axtarış
-  const QUERY = 'avropada ən ucuz şəhər', HITS = ['Krakov', 'Budapeşt', 'Porto'];
+  const QUERY = 'cheapest city in europe', HITS = ['Krakow', 'Budapest', 'Porto'];
   function search(c, t, W, H) {
     fill(c, C.sky, W, H);
     const n = floor(seg(t, 0.6, 2.8) * QUERY.length) * (t < 6.1 ? 1 : 0) || 0;
@@ -262,7 +262,7 @@ const WORKS = (() => {
   }
 
   // ---------- 10. Səyahət tətbiqi
-  const TRIPS = [['Alp dağları', '4 gün, qatarla'], ['Adriatik dənizi', '7 gün, yelkənli'], ['Praqa', '3 gün, piyada']];
+  const TRIPS = [['The Alps', '4 days by train'], ['Adriatic Sea', '7 days sailing'], ['Prague', '3 days on foot']];
   function scene(c, k, w, h) {
     if (k === 0) {
       c.fillStyle = C.sky; c.fillRect(0, 0, w, h); c.fillStyle = C.lime; circle(c, w * 0.74, h * 0.25, 46);
@@ -300,7 +300,7 @@ const WORKS = (() => {
       c.lineWidth = 5; c.strokeStyle = like > 0.5 ? C.tomato : '#a9adb5'; c.stroke(); if (like > 0.5) { c.fillStyle = C.tomato; c.fill(); }
       c.restore();
     }
-    c.fillStyle = C.paper; c.fillRect(-w / 2, -h / 2, w, 172); c.fillStyle = C.ink; font(c, 58, 800, true); text(c, 'Səfərlər', -w / 2 + 38, -h / 2 + 142); box(c, -80, -h / 2 + 20, 160, 44, 22);
+    c.fillStyle = C.paper; c.fillRect(-w / 2, -h / 2, w, 172); c.fillStyle = C.ink; font(c, 58, 800, true); text(c, 'Trips', -w / 2 + 38, -h / 2 + 142); box(c, -80, -h / 2 + 20, 160, 44, 22);
   }
 
   // ---------- 11. Düymə
@@ -313,7 +313,7 @@ const WORKS = (() => {
     }
     c.save(); c.translate(cx, cy); c.scale(press, press); c.shadowColor = 'rgba(30,35,110,.28)'; c.shadowBlur = 34; c.shadowOffsetY = 14; c.fillStyle = C.ink; box(c, -w / 2, -80, w, 160, 80); c.shadowColor = 'transparent';
     if (ok > 0) { c.globalAlpha = clamp(ok); c.fillStyle = '#12A36B'; box(c, -w / 2, -80, w, 160, 80); }
-    c.globalAlpha = 1 - clamp(sh * 3); c.fillStyle = '#fff'; font(c, 66, 700); text(c, 'Göndər', 0, 4, 'center', 'middle'); c.globalAlpha = 1; c.lineCap = 'round'; c.lineJoin = 'round';
+    c.globalAlpha = 1 - clamp(sh * 3); c.fillStyle = '#fff'; font(c, 66, 700); text(c, 'Send', 0, 4, 'center', 'middle'); c.globalAlpha = 1; c.lineCap = 'round'; c.lineJoin = 'round';
     const l = seg(t, 1.6, 3.0); if (l > 0 && l < 1) { c.strokeStyle = C.lime; c.lineWidth = 12; c.beginPath(); c.arc(0, 0, 50, -PI / 2 + l * 5, -PI / 2 + l * 5 + max(0.05, io(l) * TAU)); c.stroke(); }
     const q = seg(t, 3.15, 3.5); if (q > 0 && t < 4.5) {
       c.globalAlpha = 1 - seg(t, 4.2, 4.4); c.strokeStyle = '#fff'; c.lineWidth = 15; c.beginPath(); c.moveTo(-34, 3); const p1 = min(1, q / 0.35), p2 = seg(q, 0.35, 1); c.lineTo(-34 + 24 * p1, 3 + 25 * p1); if (p2) c.lineTo(-10 + 46 * p2, 28 - 52 * p2); c.stroke();
@@ -391,20 +391,20 @@ const WORKS = (() => {
 
   const wide = 16 / 9, tall = 4 / 5;
   return [
-    { title: 'Kinetik yazı', ratio: wide, dur: 4.8, still: 1.9, draw: kinetic, alt: '“Hər kadr hərəkət edir” sözləri bir-bir ekrana çırpılır' },
-    { title: 'Bildirişlər', ratio: tall, dur: 6, still: 1.2, draw: notes, alt: 'Telefon bildirişləri üst-üstə yığılır' },
-    { title: 'Elastik şrift', ratio: 1, dur: 5, still: 1, draw: stretch, alt: '“Avropa” sözünün hərfləri dartılıb sıxılır' },
-    { title: 'Nöqtəli maye', ratio: wide, dur: 9, still: 2, draw: halftone, alt: 'Nöqtələrdən yaranan damlalar birləşib ayrılır' },
-    { title: 'Statistika', ratio: tall, dur: 6.5, still: 4, draw: chart, alt: 'Sütunlu qrafik böyüyür, sayğac artır' },
-    { title: 'Bakıdan Avropaya', ratio: 1, dur: 10, still: 7.5, draw: globe, alt: 'Qlobusda Bakıdan Avropa şəhərlərinə xətlər çəkilir' },
-    { title: 'Sonsuz pilləkən', ratio: wide, dur: 0.9, still: 0.4, draw: stairs, alt: 'Top pilləkənlə dayanmadan aşağı tullanır' },
-    { title: 'Xalça', ratio: tall, dur: 8.4, still: 4.5, draw: carpet, alt: 'Xalça naxışı mərkəzdən kənara toxunur' },
-    { title: 'Axtarış', ratio: wide, dur: 7, still: 5, draw: search, alt: 'Axtarış sətrinə sual yazılır və nəticələr açılır' },
-    { title: 'Səyahət tətbiqi', ratio: tall, dur: 7.2, still: 1.3, draw: phone, alt: 'Telefonda səfər kartları sürüşür və bəyənilir' },
-    { title: 'Göndər düyməsi', ratio: 1, dur: 5.2, still: 3.7, draw: button, alt: 'Düymə kliklənir, yüklənir və təsdiq işarəsinə çevrilir' },
-    { title: 'Salam, dünya', ratio: wide, dur: 8.8, still: 0.4, draw: particles, alt: 'Hissəciklər müxtəlif dillərdə salam sözlərini yaradır' },
-    { title: 'Dalğa', ratio: 1, dur: 4, still: 1, draw: cubes, alt: 'İzometrik sütunlar dalğa kimi qalxıb enir' },
-    { title: 'Milçək', ratio: 1, dur: 6, still: 2, draw: fly, alt: 'Mavi personaj gözləri ilə milçəyi izləyir' },
-    { title: 'Həndəsə', ratio: 1, dur: 6.4, still: 0.6, draw: geometry, alt: 'Rəngli həndəsi kafellər fırlanıb yeni naxış yaradır' },
+    { title: 'Kinetic type', type: 'Kinetic type', ratio: wide, dur: 4.8, still: 1.9, draw: kinetic, alt: 'The words “make frames move, repeat” slam onto the screen one by one' },
+    { title: 'Notifications', type: 'Product demo', ratio: tall, dur: 6, still: 1.2, draw: notes, alt: 'Phone notifications stack up on a lock screen' },
+    { title: 'Elastic type', type: 'Kinetic type', ratio: 1, dur: 5, still: 1, draw: stretch, alt: 'The letters of “Europe” stretch and squeeze' },
+    { title: 'Halftone liquid', type: 'Character or pattern', ratio: wide, dur: 9, still: 2, draw: halftone, alt: 'Blobs made of dots merge and separate' },
+    { title: 'Growing chart', type: 'Data or map', ratio: tall, dur: 6.5, still: 4, draw: chart, alt: 'A bar chart grows while a counter climbs' },
+    { title: 'Flight map', type: 'Data or map', ratio: 1, dur: 10, still: 7.5, draw: globe, alt: 'Routes draw themselves from Baku to cities across Europe on a globe' },
+    { title: 'Endless stairs', type: 'Character or pattern', ratio: wide, dur: 0.9, still: 0.4, draw: stairs, alt: 'A ball bounces down stairs that never end' },
+    { title: 'Woven carpet', type: 'Character or pattern', ratio: tall, dur: 8.4, still: 4.5, draw: carpet, alt: 'A carpet pattern weaves outward from its centre' },
+    { title: 'Search', type: 'Product demo', ratio: wide, dur: 7, still: 5, draw: search, alt: 'A question is typed into a search bar and results open' },
+    { title: 'Travel app', type: 'Product demo', ratio: tall, dur: 7.2, still: 1.3, draw: phone, alt: 'Trip cards scroll on a phone and get liked' },
+    { title: 'Send button', type: 'Product demo', ratio: 1, dur: 5.2, still: 3.7, draw: button, alt: 'A button is clicked, loads and turns into a check mark' },
+    { title: 'Hello, world', type: 'Kinetic type', ratio: wide, dur: 8.8, still: 0.4, draw: particles, alt: 'Particles form greetings in different languages' },
+    { title: 'Block wave', type: 'Character or pattern', ratio: 1, dur: 4, still: 1, draw: cubes, alt: 'Isometric columns rise and fall like a wave' },
+    { title: 'The fly', type: 'Character or pattern', ratio: 1, dur: 6, still: 2, draw: fly, alt: 'A blue character follows a fly with its eyes' },
+    { title: 'Geometry', type: 'Character or pattern', ratio: 1, dur: 6.4, still: 0.6, draw: geometry, alt: 'Colourful geometric tiles rotate into new patterns' },
   ];
 })();

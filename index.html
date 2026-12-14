@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="az">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Motion işləri</title>
-<meta name="description" content="Kodla çəkilmiş 15 qısa animasiya.">
+<title>Motion design for hire</title>
+<meta name="description" content="Short looping animations for apps, brands and social video. See the work and request your own.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%232B3BFF'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,12 +13,77 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <h1>Motion işləri</h1>
-  <p>Kodla çəkilmiş 15 qısa animasiya. Hər biri dayanmadan təkrarlanır.</p>
-</header>
-<main id="gallery"></main>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="name" href="#top">Motion work</a>
+    <a class="link" href="#services">Services</a>
+    <a class="btn" href="#request">Request a piece</a>
+  </div>
+</nav>
+
+<main id="top">
+  <header class="wrap">
+    <h1>Motion that makes people stop scrolling</h1>
+    <p>Short looping animations for apps, brands and social video. Find one you like below and ask for your own version.</p>
+  </header>
+
+  <section class="wrap" aria-label="Work">
+    <div id="gallery"></div>
+  </section>
+
+  <section class="wrap" id="services" aria-labelledby="services-title">
+    <h2 id="services-title">What you can order</h2>
+    <dl>
+      <div><dt>Product demo</dt><dd>Your app or website in action: taps, typing, notifications and results, without a screen recording.</dd></div>
+      <div><dt>Kinetic type</dt><dd>A headline, quote or launch line where the words do the moving.</dd></div>
+      <div><dt>Data or map</dt><dd>Charts that count up, routes that draw themselves, numbers people remember.</dd></div>
+      <div><dt>Character or pattern</dt><dd>A mascot with a personality, or a graphic loop built from your brand’s shapes and colours.</dd></div>
+    </dl>
+  </section>
+
+  <section id="request" aria-labelledby="request-title">
+    <div class="wrap">
+      <div class="pitch">
+        <h2 id="request-title" tabindex="-1">Request your piece</h2>
+        <p>Describe the idea in a few sentences. The quote depends on your brief.</p>
+        <figure id="reference" hidden><canvas role="img"></canvas><figcaption></figcaption></figure>
+      </div>
+
+      <form id="form">
+        <fieldset>
+          <legend>What do you need?</legend>
+          <div class="chips">
+            <label><input type="radio" name="Type" value="Product demo" required><span>Product demo</span></label>
+            <label><input type="radio" name="Type" value="Kinetic type"><span>Kinetic type</span></label>
+            <label><input type="radio" name="Type" value="Data or map"><span>Data or map</span></label>
+            <label><input type="radio" name="Type" value="Character or pattern"><span>Character or pattern</span></label>
+            <label><input type="radio" name="Type" value="Something else"><span>Something else</span></label>
+          </div>
+        </fieldset>
+        <label class="field full">Similar to
+          <select name="Similar to" id="similar"><option value="">No reference, it’s a new idea</option></select>
+        </label>
+        <label class="field full">Your idea
+          <textarea name="Idea" rows="5" required placeholder="What should it show, and where will you use it?"></textarea>
+        </label>
+        <label class="field">Name <input name="Name" autocomplete="name" required></label>
+        <label class="field">Email <input name="Email" type="email" autocomplete="email" required></label>
+        <label class="field">Deadline (optional) <input name="Deadline" placeholder="e.g. end of March"></label>
+        <label class="field">Budget (optional) <input name="Budget" placeholder="A rough range is fine"></label>
+        <button class="btn full" type="submit">Send request</button>
+      </form>
+
+      <div id="result" tabindex="-1" hidden>
+        <h3>Demo form: nothing was sent</h3>
+        <p>This form isn’t connected to an inbox yet. This is the request it would send:</p>
+        <dl></dl>
+        <button class="btn" type="button" id="edit">Back to the form</button>
+      </div>
+    </div>
+  </section>
+</main>
 <script src="works.js"></script>
 <script src="player.js"></script>
+<script src="request.js"></script>
 </body>
 </html>
