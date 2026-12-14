@@ -1,0 +1,23 @@
+:root { --bg: #f1f2f4; --ink: #14161a; --muted: #5b606a; --gap: clamp(14px, 1.8vw, 26px); }
+* { box-sizing: border-box; margin: 0; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: Archivo, system-ui, sans-serif;
+  max-width: 1480px; margin-inline: auto;
+  padding: clamp(28px, 4.5vw, 68px) clamp(16px, 3vw, 44px) 56px;
+}
+header {
+  display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between;
+  gap: 16px 48px; margin-bottom: clamp(28px, 4vw, 56px);
+}
+h1 {
+  font-size: clamp(2.4rem, 6.4vw, 6rem); font-weight: 800; font-stretch: 118%;
+  line-height: .95; letter-spacing: -.035em;
+}
+header p { max-width: 32ch; font-size: 1.0625rem; line-height: 1.45; color: var(--muted); text-wrap: pretty; }
+main { columns: 3; column-gap: var(--gap); }
+figure { break-inside: avoid; padding-bottom: var(--gap); }
+canvas { display: block; width: 100%; border-radius: 14px; background: #dfe1e5; }
+figcaption { padding-top: 10px; font-size: .9375rem; font-weight: 500; }
+@media (max-width: 960px) { main { columns: 2; } }
+@media (max-width: 560px) { main { columns: 1; } }
