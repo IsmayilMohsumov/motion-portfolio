@@ -49,7 +49,7 @@ const I18N = (() => {
       'footer.line': 'Motion dizayn studiyası · © 2026',
 
       'home.title': 'mcagency · Motion dizayn studiyası',
-      'hero.eyebrow': 'Yeni layihələr qəbul edirik', 'hero.h1a': 'Auditoriyanın', 'hero.h1b': 'ötüb keçə bilmədiyi', 'hero.h1c': 'animasiyalar.',
+      'hero.eyebrow': 'Yeni layihələr qəbul edirik', 'hero.h1a': 'Lenti dayandıran', 'hero.h1b': 'animasiyalar.', 'hero.h1c': '',
       'hero.lead': 'mcagency tətbiqlər, brendlər və sosial media videoları üçün qısa, təkrarlanan animasiyalar hazırlayır. İşlərimizdən bəyəndiyiniz üslubu seçin, sizin versiyanızı biz hazırlayaq.',
       'hero.cta1': 'Layihəyə başlayaq', 'hero.cta2': 'İşlərimizə baxın',
       'stats.label': 'Rəqəmlərimiz', 'stats.tiktok': 'TikTok izlənməsi', 'stats.instagram': 'Instagram izlənməsi', 'stats.pieces': 'Portfoliodakı iş',
