@@ -1,8 +1,0 @@
-// Cloudflare Workers: saytı statik fayllar kimi yayımlayır (build yoxdur).
-{
-  "name": "mcagency",
-  "compatibility_date": "2026-12-01",
-  "assets": {
-    "directory": "./"
-  }
-}
