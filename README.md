@@ -10,6 +10,7 @@ Səhifələr: `index.html` (ana), `work.html` (işlər), `services.html` (xidmə
 - `i18n.js`: AZ/EN mətnləri
 - `layout.js`: bütün səhifələrdə ortaq menyu və footer
 - `stats.js`: hero-dakı sayılan rəqəmlər (TikTok/Instagram rəqəmləri hələ nümunədir)
+- `reels.js` + `media/`: kanallardan (AvropadaSən, BenAvrupadayım) qısa, səssiz xəritə klipləri
 - `gallery.js`, `contact.js`, `hero.js`, `player.js`, `style.css`
 
 Fayl dəyişəndə HTML-dəki `?v=` nömrəsini yeniləyin, yoxsa brauzer köhnə faylı keşdən götürə bilər.

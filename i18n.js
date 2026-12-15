@@ -9,15 +9,17 @@ const I18N = (() => {
 
       'home.title': 'mcagency · Motion design studio',
       'hero.eyebrow': 'Taking new projects', 'hero.h1a': 'Motion your audience', 'hero.h1b': 'can’t scroll past.', 'hero.h1c': '',
-      'hero.lead': 'mcagency designs short looping animations for apps, brands and social video. Pick a style from our work and we’ll make your version.',
+      'hero.lead': 'mcagency makes animations, custom designs and video edits for apps, brands and social media. Pick a style from our work and we’ll make your version.',
       'hero.cta1': 'Start a project', 'hero.cta2': 'See our work',
       'stats.label': 'Our numbers', 'stats.tiktok': 'TikTok views', 'stats.instagram': 'Instagram views', 'stats.pieces': 'Pieces in the portfolio',
-      'tick.1': 'Kinetic type', 'tick.2': 'Product UI', 'tick.3': 'Data & maps', 'tick.4': 'Characters', 'tick.5': 'Patterns', 'tick.6': 'Social loops', 'tick.7': 'Launch videos',
-      'home.eyebrow': 'Selected work', 'home.h2': 'The work, at a glance', 'home.all': 'See all 15 pieces',
+      'tick.1': 'Kinetic type', 'tick.2': 'Product UI', 'tick.3': 'Data & maps', 'tick.4': 'Characters', 'tick.5': 'Patterns', 'tick.6': 'Social loops', 'tick.7': 'Video montaj',
+      'home.eyebrow': 'Selected work', 'home.h2': 'The work, at a glance', 'home.all': 'See all our work',
+      'reels.eyebrow': 'Real projects', 'reels.h2': 'Map animations from our channels', 'reels.lead': 'Made for the AvropadaSən and BenAvrupadayım channels: maps, routes and numbers that tell the story.',
       'cta.h2': 'Have an idea for a loop?', 'cta.p': 'Tell us about it and we’ll prepare a quote for your brief.', 'cta.btn': 'Contact us',
 
-      'work.title': 'Our work · mcagency', 'work.eyebrow': '15 pieces in the portfolio', 'work.h1': 'Our work',
-      'work.lead': 'Short loops made in code: product demos, kinetic type, data and characters. Every piece can be made again in your brand’s colours and words.',
+      'work.title': 'Our work · mcagency', 'work.eyebrow': '24 pieces in the portfolio', 'work.h1': 'Our work',
+      'work.lead': 'Map animations from our own channels, plus short loops made in code. Every piece can be made again in your brand’s colours and words.',
+      'loops.eyebrow': 'Loops', 'loops.h2': 'Motion made in code',
       'work.filters': 'Filter the work', 'work.allf': 'All', 'card.ask': 'Request',
       'studio.eyebrow': 'The studio', 'studio.h3': 'Have something else in mind?', 'studio.p': 'Tell us the idea. We’ll make a piece that’s only yours.', 'studio.link': 'Start a project',
 
@@ -27,6 +29,8 @@ const I18N = (() => {
       'svc.2.dd': 'A headline, quote or launch line where the words do the moving.',
       'svc.3.dd': 'Charts that count up, routes that draw themselves, numbers people remember.',
       'svc.4.dd': 'A mascot with a personality, or a graphic loop built from your brand’s shapes and colours.',
+      'svc.5.dd': 'Visuals made only for your company: brand graphics, social media templates, covers and presentation slides.',
+      'svc.6.dd': 'Your footage cut into Reels, TikToks and YouTube videos, with captions, music, maps and motion graphics.',
       'how.eyebrow': 'Process', 'how.h2': 'How it works',
       'how.1.h': 'Send the idea', 'how.1.p': 'A few sentences and, if you have one, a piece from our work that you like.',
       'how.2.h': 'Get a quote', 'how.2.p': 'The price depends on your brief, not on a fixed list.',
@@ -41,7 +45,8 @@ const I18N = (() => {
       'form.ref': 'Your reference: {title}',
       'result.h3': 'Demo form: nothing was sent', 'result.p': 'This form isn’t connected to an inbox yet. This is the request it would send:', 'result.back': 'Back to the form',
 
-      'type.product': 'Product demo', 'type.kinetic': 'Kinetic type', 'type.data': 'Data or map', 'type.character': 'Character or pattern', 'type.other': 'Something else',
+      'type.product': 'Product demo', 'type.kinetic': 'Kinetic type', 'type.data': 'Data or map', 'type.character': 'Character or pattern', 'type.design': 'Custom design for companies', 'type.video': 'Video editing', 'type.other': 'Something else',
+      'r.who-uses-the-euro': 'Who uses the euro', 'r.zabka-map': 'Żabka and BİM on the map', 'r.german-place-names': 'German place names', 'r.minimum-wage-map': 'Minimum wage across Europe', 'r.ford-1963-route': 'Ford’s 1963 route', 'r.five-signs-map': 'Turks across Europe', 'r.where-brands-come-from': 'Where brands come from', 'r.what-100-euros-buys': 'What 100 euros buys', 'r.find-the-city': 'Find the city quiz',
     },
     az: {
       'nav.label': 'Əsas menyu', 'nav.home': 'mcagency, ana səhifə', 'nav.work': 'İşlərimiz', 'nav.services': 'Xidmətlər', 'nav.contact': 'Əlaqə',
@@ -49,16 +54,18 @@ const I18N = (() => {
       'footer.line': 'Motion dizayn studiyası · © 2026',
 
       'home.title': 'mcagency · Motion dizayn studiyası',
-      'hero.eyebrow': 'Yeni layihələr qəbul edirik', 'hero.h1a': 'Lenti dayandıran', 'hero.h1b': 'animasiyalar.', 'hero.h1c': '',
-      'hero.lead': 'mcagency tətbiqlər, brendlər və sosial media videoları üçün qısa, təkrarlanan animasiyalar hazırlayır. İşlərimizdən bəyəndiyiniz üslubu seçin, sizin versiyanızı biz hazırlayaq.',
+      'hero.eyebrow': 'Yeni layihələr qəbul edirik', 'hero.h1a': 'Baxış və satış gətirən', 'hero.h1b': 'animasiyalar.', 'hero.h1c': '',
+      'hero.lead': 'mcagency tətbiqlər, brendlər və sosial media üçün göz oxşayan animasiyalar, fərdi dizayn və video montaj hazırlayır. İşlərimizdən bəyəndiyiniz üslubu seçin, sizin versiyanızı biz hazırlayaq.',
       'hero.cta1': 'Layihəyə başlayaq', 'hero.cta2': 'İşlərimizə baxın',
       'stats.label': 'Rəqəmlərimiz', 'stats.tiktok': 'TikTok izlənməsi', 'stats.instagram': 'Instagram izlənməsi', 'stats.pieces': 'Portfoliodakı iş',
       'tick.1': 'Kinetik yazı', 'tick.2': 'Məhsul interfeysi', 'tick.3': 'Data və xəritələr', 'tick.4': 'Personajlar', 'tick.5': 'Naxışlar', 'tick.6': 'Sosial media', 'tick.7': 'Təqdimat videoları',
-      'home.eyebrow': 'Seçilmiş işlər', 'home.h2': 'İşlərimizə qısa baxış', 'home.all': 'Bütün 15 işə baxın',
+      'home.eyebrow': 'Seçilmiş işlər', 'home.h2': 'İşlərimizə qısa baxış', 'home.all': 'Bütün işlərə baxın',
+      'reels.eyebrow': 'Real layihələr', 'reels.h2': 'Kanallarımızdan xəritə animasiyaları', 'reels.lead': 'AvropadaSən və BenAvrupadayım kanalları üçün hazırladıqlarımız: hekayəni danışan xəritələr, marşrutlar və rəqəmlər.',
       'cta.h2': 'Animasiya ideyanız var?', 'cta.p': 'Bizə yazın, briefinizə uyğun qiymət təklifi hazırlayaq.', 'cta.btn': 'Bizimlə əlaqə',
 
-      'work.title': 'İşlərimiz · mcagency', 'work.eyebrow': 'Portfolioda 15 iş', 'work.h1': 'İşlərimiz',
-      'work.lead': 'Kodla hazırlanmış qısa animasiyalar: məhsul demoları, kinetik yazı, data və personajlar. Hər işi sizin brendin rəngləri və sözləri ilə yenidən hazırlaya bilərik.',
+      'work.title': 'İşlərimiz · mcagency', 'work.eyebrow': 'Portfolioda 24 iş', 'work.h1': 'İşlərimiz',
+      'work.lead': 'Öz kanallarımız üçün hazırladığımız xəritə animasiyaları və kodla qurulmuş qısa animasiyalar. Hər birini brendinizin rəng və sözləri ilə yenidən hazırlaya bilərik.',
+      'loops.eyebrow': 'Animasiyalar', 'loops.h2': 'Kodla hazırlanmış motion',
       'work.filters': 'İşləri süzgəcdən keçir', 'work.allf': 'Hamısı', 'card.ask': 'Sifariş et',
       'studio.eyebrow': 'Studiya', 'studio.h3': 'Başqa bir ideyanız var?', 'studio.p': 'İdeyanızı yazın, yalnız sizə məxsus bir iş hazırlayaq.', 'studio.link': 'Layihəyə başlayaq',
 
@@ -68,6 +75,8 @@ const I18N = (() => {
       'svc.2.dd': 'Sözlərin özünün hərəkət etdiyi başlıq, sitat və ya təqdimat cümləsi.',
       'svc.3.dd': 'Sayaraq böyüyən qrafiklər, özü çəkilən marşrutlar, yadda qalan rəqəmlər.',
       'svc.4.dd': 'Xarakterli maskot və ya brendinizin forma və rənglərindən qurulmuş qrafik animasiya.',
+      'svc.5.dd': 'Yalnız şirkətiniz üçün hazırlanan vizuallar: brend qrafikası, sosial media şablonları, üz qabıqları və təqdimat slaydları.',
+      'svc.6.dd': 'Çəkilişlərinizi Reels, TikTok və YouTube videolarına çeviririk: altyazı, musiqi, xəritə və motion qrafika ilə.',
       'how.eyebrow': 'Proses', 'how.h2': 'Necə işləyirik',
       'how.1.h': 'İdeyanı göndərin', 'how.1.p': 'Bir neçə cümlə və istəsəniz, işlərimizdən bəyəndiyiniz bir nümunə.',
       'how.2.h': 'Qiymət təklifi alın', 'how.2.p': 'Qiymət sabit siyahıdan yox, sizin briefinizdən asılıdır.',
@@ -82,6 +91,8 @@ const I18N = (() => {
       'form.ref': 'Nümunəniz: {title}',
       'result.h3': 'Demo forma: heç nə göndərilmədi', 'result.p': 'Bu forma hələ heç bir poçt qutusuna qoşulmayıb. Göndəriləcək sorğu belədir:', 'result.back': 'Formaya qayıt',
 
+      'type.design': 'Şirkətlər üçün fərdi dizayn', 'type.video': 'Video montaj',
+      'r.who-uses-the-euro': 'Avronu kimlər istifadə edir', 'r.zabka-map': 'Xəritədə Żabka və BİM', 'r.german-place-names': 'Alman yer adları', 'r.minimum-wage-map': 'Avropada minimum maaş', 'r.ford-1963-route': 'Ford və 1963-cü il', 'r.five-signs-map': 'Avropadakı türklər', 'r.where-brands-come-from': 'Brendlər haradandır', 'r.what-100-euros-buys': '100 avroya nə alınır', 'r.find-the-city': 'Şəhəri tap viktorinası',
       'type.product': 'Məhsul demosu', 'type.kinetic': 'Kinetik yazı', 'type.data': 'Data və ya xəritə', 'type.character': 'Personaj və ya naxış', 'type.other': 'Başqa bir şey',
 
       'w.make-frames-move.title': 'Kadrları hərəkətə gətir', 'w.make-frames-move.alt': '“Make frames move, repeat” sözləri bir-bir ekrana çırpılır',

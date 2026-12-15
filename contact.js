@@ -21,6 +21,8 @@
 
   const ref = WORKS.find((w) => w.id === new URLSearchParams(location.search).get('ref'));
   if (ref) { similar.value = ref.id; form.elements.type.value = ref.typeKey; showReference(); }
+  const askType = new URLSearchParams(location.search).get('type');
+  if (!ref && askType && form.querySelector(`[name=type][value="${CSS.escape(askType)}"]`)) form.elements.type.value = askType;
 
   // Nəticə siyahısı: sahə adları və seçimlər seçilmiş dildə göstərilir.
   const LABEL = { type: 'form.type', similar: 'form.similar', idea: 'form.idea', name: 'form.name', email: 'form.email', deadline: 'form.deadline', budget: 'form.budget' };
