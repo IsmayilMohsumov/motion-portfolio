@@ -35,7 +35,6 @@
     }
     item.work = work;
     canvas.style.aspectRatio = work.ratio;
-    if (canvas.getAttribute('role') === 'img') canvas.setAttribute('aria-label', work.alt);
     fit(item, true);
   }
 
