@@ -1,22 +1,33 @@
-// İş kartları. <div id="gallery" data-pick="id,id,..."> yalnız seçilənləri göstərir; #filters varsa filtrlər qurulur.
+// İş kartları: animasiyalar (WORKS) və videolar (REELS). data-pick="id,..." yalnız seçilənləri göstərir; #filters varsa filtrlər qurulur.
 (() => {
   const box = document.getElementById('gallery');
   if (!box) return;
   const el = (tag, cls, attrs = {}) => Object.assign(document.createElement(tag), cls ? { className: cls } : {}, attrs);
+  // Videolar və animasiyalar növbə ilə düzülür.
+  const all = [];
+  for (let i = 0; i < Math.max(REELS.length, WORKS.length); i++) all.push(REELS[i], WORKS[i]);
+  const items = all.filter(Boolean);
   const pick = box.dataset.pick?.split(',');
-  const list = pick ? pick.map((id) => WORKS.find((w) => w.id === id)) : WORKS;
+  const list = pick ? pick.map((id) => items.find((w) => w.id === id)).filter(Boolean) : items;
 
   const cards = list.map((work) => {
-    const card = el('article', 'card'), canvas = el('canvas'), meta = el('div', 'meta'), text = el('div');
-    canvas.setAttribute('role', 'img');
-    canvas.dataset.i18nAttr = `aria-label:w.${work.id}.alt`;
-    const h3 = el('h3', '', { id: `t-${work.id}` }); h3.dataset.i18n = `w.${work.id}.title`;
-    const p = el('p'); p.dataset.i18n = `type.${work.typeKey}`;
-    const ask = el('a', 'ask', { href: `contact.html?ref=${work.id}` });
+    const card = el('article', 'card'), meta = el('div', 'meta'), text = el('div');
+    const key = work.video ? `r.${work.id}` : `w.${work.id}.title`;
+    const h3 = el('h3', '', { id: `t-${work.id}` }); h3.dataset.i18n = key;
+    const p = el('p'), type = el('span'); type.dataset.i18n = `type.${work.typeKey}`;
+    if (work.video) p.append(`${work.channel} · `);
+    p.append(type);
+    const ask = el('a', 'ask', { href: work.video ? `contact.html?type=${work.typeKey}` : `contact.html?ref=${work.id}` });
     ask.dataset.i18n = 'card.ask'; ask.setAttribute('aria-describedby', h3.id);
-    text.append(h3, p); meta.append(text, ask); card.append(canvas, meta);
+    text.append(h3, p); meta.append(text, ask);
     card.dataset.type = work.typeKey;
-    box.append(card); PLAYER.add(canvas, work);
+    if (work.video) card.append(REEL_VIDEO(work), meta);
+    else {
+      const canvas = el('canvas'); canvas.setAttribute('role', 'img');
+      canvas.dataset.i18nAttr = `aria-label:w.${work.id}.alt`;
+      card.append(canvas, meta); PLAYER.add(canvas, work);
+    }
+    box.append(card);
     return card;
   });
 
@@ -30,7 +41,7 @@
     const buttons = types.map((type) => {
       const b = el('button', 'filter', { type: 'button' }), label = el('span');
       label.dataset.i18n = type === 'all' ? 'work.allf' : `type.${type}`;
-      const count = type === 'all' ? WORKS.length : WORKS.filter((w) => w.typeKey === type).length;
+      const count = type === 'all' ? list.length : list.filter((w) => w.typeKey === type).length;
       b.append(label, el('span', 'count', { textContent: count }));
       b.setAttribute('aria-pressed', type === 'all');
       b.addEventListener('click', () => {

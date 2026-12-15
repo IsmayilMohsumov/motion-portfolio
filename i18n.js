@@ -8,7 +8,7 @@ const I18N = (() => {
       'footer.line': 'Motion design studio · © 2026',
 
       'home.title': 'mcagency · Motion design studio',
-      'hero.eyebrow': 'Taking new projects', 'hero.h1a': 'Motion your audience', 'hero.h1b': 'can’t scroll past.', 'hero.h1c': '',
+      'hero.eyebrow': 'Taking new projects', 'hero.h1a': 'Motion your audience', 'hero.h1b': 'can’t scroll past', 'hero.h1c': '',
       'hero.lead': 'mcagency makes animations, custom designs and video edits for apps, brands and social media. Pick a style from our work and we’ll make your version.',
       'hero.cta1': 'Start a project', 'hero.cta2': 'See our work',
       'stats.label': 'Our numbers', 'stats.tiktok': 'TikTok views', 'stats.instagram': 'Instagram views', 'stats.pieces': 'Pieces in the portfolio',
@@ -17,8 +17,8 @@ const I18N = (() => {
       'reels.eyebrow': 'Real projects', 'reels.h2': 'Map animations from our channels', 'reels.lead': 'Made for the AvropadaSən and BenAvrupadayım channels: maps, routes and numbers that tell the story.',
       'cta.h2': 'Have an idea for a loop?', 'cta.p': 'Tell us about it and we’ll prepare a quote for your brief.', 'cta.btn': 'Contact us',
 
-      'work.title': 'Our work · mcagency', 'work.eyebrow': '24 pieces in the portfolio', 'work.h1': 'Our work',
-      'work.lead': 'Map animations from our own channels, plus short loops made in code. Every piece can be made again in your brand’s colours and words.',
+      'work.title': 'Our work · mcagency', 'work.eyebrow': '25 pieces in the portfolio', 'work.h1': 'Our work',
+      'work.lead': 'Videos from our own channels and short loops made in code. Every piece can be made again in your brand’s colours and words.',
       'loops.eyebrow': 'Loops', 'loops.h2': 'Motion made in code',
       'work.filters': 'Filter the work', 'work.allf': 'All', 'card.ask': 'Request',
       'studio.eyebrow': 'The studio', 'studio.h3': 'Have something else in mind?', 'studio.p': 'Tell us the idea. We’ll make a piece that’s only yours.', 'studio.link': 'Start a project',
@@ -46,7 +46,7 @@ const I18N = (() => {
       'result.h3': 'Demo form: nothing was sent', 'result.p': 'This form isn’t connected to an inbox yet. This is the request it would send:', 'result.back': 'Back to the form',
 
       'type.product': 'Product demo', 'type.kinetic': 'Kinetic type', 'type.data': 'Data or map', 'type.character': 'Character or pattern', 'type.design': 'Custom design for companies', 'type.video': 'Video editing', 'type.other': 'Something else',
-      'r.who-uses-the-euro': 'Who uses the euro', 'r.zabka-map': 'Żabka and BİM on the map', 'r.german-place-names': 'German place names', 'r.minimum-wage-map': 'Minimum wage across Europe', 'r.ford-1963-route': 'Ford’s 1963 route', 'r.five-signs-map': 'Turks across Europe', 'r.where-brands-come-from': 'Where brands come from', 'r.what-100-euros-buys': 'What 100 euros buys', 'r.find-the-city': 'Find the city quiz',
+      'r.language-guides': 'Language guides promo', 'r.who-uses-the-euro': 'Who uses the euro', 'r.zabka-map': 'Żabka and BİM on the map', 'r.german-place-names': 'German place names', 'r.minimum-wage-map': 'Minimum wage across Europe', 'r.ford-1963-route': 'Ford’s 1963 route', 'r.five-signs-map': 'Turks across Europe', 'r.where-brands-come-from': 'Where brands come from', 'r.what-100-euros-buys': 'What 100 euros buys', 'r.find-the-city': 'Find the city quiz',
     },
     az: {
       'nav.label': 'Əsas menyu', 'nav.home': 'mcagency, ana səhifə', 'nav.work': 'İşlərimiz', 'nav.services': 'Xidmətlər', 'nav.contact': 'Əlaqə',
@@ -54,7 +54,7 @@ const I18N = (() => {
       'footer.line': 'Motion dizayn studiyası · © 2026',
 
       'home.title': 'mcagency · Motion dizayn studiyası',
-      'hero.eyebrow': 'Yeni layihələr qəbul edirik', 'hero.h1a': 'Baxış və satış gətirən', 'hero.h1b': 'animasiyalar.', 'hero.h1c': '',
+      'hero.eyebrow': 'Yeni layihələr qəbul edirik', 'hero.h1a': 'Baxış və satış gətirən', 'hero.h1b': 'animasiyalar', 'hero.h1c': '',
       'hero.lead': 'mcagency tətbiqlər, brendlər və sosial media üçün göz oxşayan animasiyalar, fərdi dizayn və video montaj hazırlayır. İşlərimizdən bəyəndiyiniz üslubu seçin, sizin versiyanızı biz hazırlayaq.',
       'hero.cta1': 'Layihəyə başlayaq', 'hero.cta2': 'İşlərimizə baxın',
       'stats.label': 'Rəqəmlərimiz', 'stats.tiktok': 'TikTok izlənməsi', 'stats.instagram': 'Instagram izlənməsi', 'stats.pieces': 'Portfoliodakı iş',
@@ -63,8 +63,8 @@ const I18N = (() => {
       'reels.eyebrow': 'Real layihələr', 'reels.h2': 'Kanallarımızdan xəritə animasiyaları', 'reels.lead': 'AvropadaSən və BenAvrupadayım kanalları üçün hazırladıqlarımız: hekayəni danışan xəritələr, marşrutlar və rəqəmlər.',
       'cta.h2': 'Animasiya ideyanız var?', 'cta.p': 'Bizə yazın, briefinizə uyğun qiymət təklifi hazırlayaq.', 'cta.btn': 'Bizimlə əlaqə',
 
-      'work.title': 'İşlərimiz · mcagency', 'work.eyebrow': 'Portfolioda 24 iş', 'work.h1': 'İşlərimiz',
-      'work.lead': 'Öz kanallarımız üçün hazırladığımız xəritə animasiyaları və kodla qurulmuş qısa animasiyalar. Hər birini brendinizin rəng və sözləri ilə yenidən hazırlaya bilərik.',
+      'work.title': 'İşlərimiz · mcagency', 'work.eyebrow': 'Portfolioda 25 iş', 'work.h1': 'İşlərimiz',
+      'work.lead': 'Öz kanallarımız üçün hazırladığımız videolar və kodla qurulmuş qısa animasiyalar. Hər birini brendinizin rəng və sözləri ilə yenidən hazırlaya bilərik.',
       'loops.eyebrow': 'Animasiyalar', 'loops.h2': 'Kodla hazırlanmış motion',
       'work.filters': 'İşləri süzgəcdən keçir', 'work.allf': 'Hamısı', 'card.ask': 'Sifariş et',
       'studio.eyebrow': 'Studiya', 'studio.h3': 'Başqa bir ideyanız var?', 'studio.p': 'İdeyanızı yazın, yalnız sizə məxsus bir iş hazırlayaq.', 'studio.link': 'Layihəyə başlayaq',
@@ -92,7 +92,7 @@ const I18N = (() => {
       'result.h3': 'Demo forma: heç nə göndərilmədi', 'result.p': 'Bu forma hələ heç bir poçt qutusuna qoşulmayıb. Göndəriləcək sorğu belədir:', 'result.back': 'Formaya qayıt',
 
       'type.design': 'Şirkətlər üçün fərdi dizayn', 'type.video': 'Video montaj',
-      'r.who-uses-the-euro': 'Avronu kimlər istifadə edir', 'r.zabka-map': 'Xəritədə Żabka və BİM', 'r.german-place-names': 'Alman yer adları', 'r.minimum-wage-map': 'Avropada minimum maaş', 'r.ford-1963-route': 'Ford və 1963-cü il', 'r.five-signs-map': 'Avropadakı türklər', 'r.where-brands-come-from': 'Brendlər haradandır', 'r.what-100-euros-buys': '100 avroya nə alınır', 'r.find-the-city': 'Şəhəri tap viktorinası',
+      'r.language-guides': 'Dil bələdçiləri reklamı', 'r.who-uses-the-euro': 'Avronu kimlər istifadə edir', 'r.zabka-map': 'Xəritədə Żabka və BİM', 'r.german-place-names': 'Alman yer adları', 'r.minimum-wage-map': 'Avropada minimum maaş', 'r.ford-1963-route': 'Ford və 1963-cü il', 'r.five-signs-map': 'Avropadakı türklər', 'r.where-brands-come-from': 'Brendlər haradandır', 'r.what-100-euros-buys': '100 avroya nə alınır', 'r.find-the-city': 'Şəhəri tap viktorinası',
       'type.product': 'Məhsul demosu', 'type.kinetic': 'Kinetik yazı', 'type.data': 'Data və ya xəritə', 'type.character': 'Personaj və ya naxış', 'type.other': 'Başqa bir şey',
 
       'w.make-frames-move.title': 'Kadrları hərəkətə gətir', 'w.make-frames-move.alt': '“Make frames move, repeat” sözləri bir-bir ekrana çırpılır',

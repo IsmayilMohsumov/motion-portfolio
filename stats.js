@@ -1,6 +1,6 @@
 // Hero-dakı rəqəmlər səhifə açılanda sıfırdan sayılaraq artır.
 // DİQQƏT: TikTok və Instagram rəqəmləri hələlik NÜMUNƏDİR. Real rəqəmləri buraya yazın.
-const STATS = { tiktok: 900000, instagram: 200000, pieces: 24 };
+const STATS = { tiktok: 900000, instagram: 200000, pieces: 25 };
 
 (() => {
   const nodes = [...document.querySelectorAll('[data-stat]')];

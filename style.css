@@ -113,6 +113,7 @@ nav.solid, nav.open { background: rgba(5, 7, 12, .82); backdrop-filter: blur(14p
 .count { font: 500 .75rem var(--mono); opacity: .6; }
 #gallery { columns: 3; column-gap: var(--gap); }
 .card { break-inside: avoid; margin-bottom: var(--gap); }
+.card video { display: block; width: 100%; height: auto; object-fit: cover; border-radius: 18px; background: #121621; box-shadow: inset 0 0 0 1px var(--line); }
 .card canvas { display: block; width: 100%; border-radius: 18px; background: #121621; box-shadow: inset 0 0 0 1px var(--line); }
 .meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 4px 6px; }
 .meta h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: -.02em; }
