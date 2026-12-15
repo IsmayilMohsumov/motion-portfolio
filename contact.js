@@ -1,4 +1,5 @@
-// Demo sifariş forması: heç nə göndərmir. ?ref=iş-id ilə gəlinəndə nümunə və növ özü seçilir.
+// Sifariş forması: Web3Forms vasitəsilə emailə göndərir (açar açıqdır, ünvan saytda görünmür).
+// ?ref=iş-id ilə gəlinəndə nümunə və növ özü seçilir.
 (() => {
   const $ = (id) => document.getElementById(id);
   const form = $('form'), similar = $('similar'), result = $('result'), reference = $('reference');
@@ -35,9 +36,31 @@
     });
     result.querySelector('dl').replaceChildren(...rows);
   }
-  form.addEventListener('submit', (e) => {
-    e.preventDefault(); summarize();
-    form.hidden = true; result.hidden = false; result.focus();
+  const ACCESS_KEY = 'eb9b61a9-f3a1-4ab9-9b23-55563ee31ed2';
+  const send = form.querySelector('[type=submit]'), error = $('form-error');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (form.elements.botcheck.checked) return;
+    error.hidden = true; send.disabled = true; send.textContent = t('form.sending');
+    const data = Object.fromEntries([...new FormData(form)].filter(([k, v]) => k !== 'botcheck' && v.trim())
+      .map(([k, v]) => [t(LABEL[k]).replace(/\s*\(.*\)$/, ''), VALUE[k] ? VALUE[k](v) : v]));
+    const typeName = t(`type.${form.elements.type.value}`);
+    try {
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          access_key: ACCESS_KEY, subject: `mcagency: ${typeName} · ${form.elements.name.value.trim()}`,
+          from_name: 'mcagency sayt', replyto: form.elements.email.value.trim(), [t('form.lang')]: I18N.lang.toUpperCase(), ...data,
+        }),
+      });
+      const json = await res.json().catch(() => ({}));
+      if (!res.ok || !json.success) throw new Error(json.message || res.status);
+      summarize(); form.hidden = true; result.hidden = false; result.focus();
+    } catch {
+      error.hidden = false;
+    } finally {
+      send.disabled = false; send.textContent = t('form.send');
+    }
   });
-  $('edit').addEventListener('click', () => { form.hidden = false; result.hidden = true; form.elements.idea.focus(); });
+  $('edit').addEventListener('click', () => { form.reset(); showReference(); form.hidden = false; result.hidden = true; form.elements.idea.focus(); });
 })();

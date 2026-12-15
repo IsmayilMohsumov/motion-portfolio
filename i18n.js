@@ -43,7 +43,8 @@ const I18N = (() => {
       'form.name': 'Name', 'form.email': 'Email', 'form.deadline': 'Deadline (optional)', 'form.deadline.ph': 'e.g. end of March',
       'form.budget': 'Budget (optional)', 'form.budget.ph': 'A rough range is fine', 'form.send': 'Send request',
       'form.ref': 'Your reference: {title}',
-      'result.h3': 'Demo form: nothing was sent', 'result.p': 'This form isn’t connected to an inbox yet. This is the request it would send:', 'result.back': 'Back to the form',
+      'form.sending': 'Sending…', 'form.lang': 'Site language', 'form.error': 'The request didn’t go through. Check your connection and try again.',
+      'result.h3': 'Thank you, your request was sent', 'result.p': 'We’ll reply to your email soon. This is what you sent:', 'result.back': 'Send another request',
 
       'type.product': 'Product demo', 'type.kinetic': 'Kinetic type', 'type.data': 'Data or map', 'type.character': 'Character or pattern', 'type.design': 'Custom design for companies', 'type.video': 'Video editing', 'type.other': 'Something else',
       'r.language-guides': 'Language guides promo', 'r.who-uses-the-euro': 'Who uses the euro', 'r.zabka-map': 'Żabka and BİM on the map', 'r.german-place-names': 'German place names', 'r.minimum-wage-map': 'Minimum wage across Europe', 'r.ford-1963-route': 'Ford’s 1963 route', 'r.five-signs-map': 'Turks across Europe', 'r.where-brands-come-from': 'Where brands come from', 'r.what-100-euros-buys': 'What 100 euros buys', 'r.find-the-city': 'Find the city quiz',
@@ -89,7 +90,8 @@ const I18N = (() => {
       'form.name': 'Ad', 'form.email': 'Email', 'form.deadline': 'Son tarix (istəyə görə)', 'form.deadline.ph': 'məs. mart ayının sonu',
       'form.budget': 'Büdcə (istəyə görə)', 'form.budget.ph': 'Təxmini aralıq kifayətdir', 'form.send': 'Sorğunu göndər',
       'form.ref': 'Nümunəniz: {title}',
-      'result.h3': 'Demo forma: heç nə göndərilmədi', 'result.p': 'Bu forma hələ heç bir poçt qutusuna qoşulmayıb. Göndəriləcək sorğu belədir:', 'result.back': 'Formaya qayıt',
+      'form.sending': 'Göndərilir…', 'form.lang': 'Saytın dili', 'form.error': 'Sorğu göndərilmədi. İnterneti yoxlayıb yenidən cəhd edin.',
+      'result.h3': 'Təşəkkürlər, sorğunuz göndərildi', 'result.p': 'Tezliklə emailinizə cavab yazacağıq. Göndərdiyiniz sorğu:', 'result.back': 'Yeni sorğu göndər',
 
       'type.design': 'Şirkətlər üçün fərdi dizayn', 'type.video': 'Video montaj',
       'r.language-guides': 'Dil bələdçiləri reklamı', 'r.who-uses-the-euro': 'Avronu kimlər istifadə edir', 'r.zabka-map': 'Xəritədə Żabka və BİM', 'r.german-place-names': 'Alman yer adları', 'r.minimum-wage-map': 'Avropada minimum maaş', 'r.ford-1963-route': 'Ford və 1963-cü il', 'r.five-signs-map': 'Avropadakı türklər', 'r.where-brands-come-from': 'Brendlər haradandır', 'r.what-100-euros-buys': '100 avroya nə alınır', 'r.find-the-city': 'Şəhəri tap viktorinası',
