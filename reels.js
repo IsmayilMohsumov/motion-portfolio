@@ -26,7 +26,7 @@ const REELS = [
     const card = document.createElement('article'); card.className = 'reel';
     const video = Object.assign(document.createElement('video'), { muted: true, loop: true, playsInline: true, preload: 'none', poster: `media/${reel.id}.jpg` });
     video.setAttribute('muted', ''); video.setAttribute('playsinline', '');
-    video.dataset.src = `media/${reel.id}.mp4`;
+    video.dataset.src = `media/${reel.id}.mp4?v=1797346049`;
     video.dataset.i18nAttr = `aria-label:r.${reel.id}`;
     card.innerHTML = `<div class="meta"><div><h3 id="r-${reel.id}" data-i18n="r.${reel.id}"></h3><p>${reel.channel}</p></div>
       <a class="ask" href="contact.html?type=data" aria-describedby="r-${reel.id}" data-i18n="card.ask"></a></div>`;
