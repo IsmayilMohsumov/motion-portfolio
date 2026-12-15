@@ -4,35 +4,68 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Motion design for hire</title>
-<meta name="description" content="Short looping animations for apps, brands and social video. See the work and request your own.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%232B3BFF'/></svg>">
+<meta name="theme-color" content="#05070c">
+<title>mcagency · Motion design studio</title>
+<meta name="description" content="mcagency makes short looping animations for apps, brands and social video. See the work and request your own.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%2305070c'/><path d='M8 22V12l4 6 4-6v10M24 13.5a4 4 0 1 0 0 7' fill='none' stroke='%2367e8f9' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400..800&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#work">Skip to the work</a>
 <nav aria-label="Main">
   <div class="wrap">
-    <a class="name" href="#top">Motion work</a>
-    <a class="link" href="#services">Services</a>
-    <a class="btn" href="#request">Request a piece</a>
+    <a class="logo" href="#top" aria-label="mcagency, back to top"><span class="mark" aria-hidden="true">mc</span>mcagency</a>
+    <div class="links">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#request">Contact</a>
+    </div>
+    <a class="btn light" href="#request">Start a project</a>
   </div>
 </nav>
 
 <main id="top">
-  <header class="wrap">
-    <h1>Motion that makes people stop scrolling</h1>
-    <p>Short looping animations for apps, brands and social video. Find one you like below and ask for your own version.</p>
-  </header>
+  <section class="hero" aria-labelledby="hero-title">
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <div class="hero-in wrap">
+      <p class="eyebrow pill"><span class="dot" aria-hidden="true"></span>Taking new projects</p>
+      <h1 id="hero-title">Motion your audience <span class="tide">can’t scroll past.</span></h1>
+      <p class="lead">mcagency designs short looping animations for apps, brands and social video. Pick a style from the work below and we’ll make your version.</p>
+      <div class="ctas">
+        <a class="btn light big" href="#request">Start a project <span aria-hidden="true">→</span></a>
+        <a class="btn ghost big" href="#work">See the work</a>
+      </div>
+      <div class="proof">
+        <div class="thumbs" id="thumbs" aria-hidden="true"></div>
+        <p><strong>15 pieces</strong> in the portfolio, all made in code</p>
+      </div>
+    </div>
+  </section>
 
-  <section class="wrap" aria-label="Work">
+  <div class="ticker" aria-hidden="true">
+    <div class="track">
+      <span>Kinetic type</span><span>Product UI</span><span>Data &amp; maps</span><span>Characters</span><span>Patterns</span><span>Social loops</span><span>Launch videos</span>
+      <span>Kinetic type</span><span>Product UI</span><span>Data &amp; maps</span><span>Characters</span><span>Patterns</span><span>Social loops</span><span>Launch videos</span>
+    </div>
+  </div>
+
+  <section class="wrap" id="work" aria-labelledby="work-title">
+    <p class="eyebrow">15 pieces in the portfolio</p>
+    <div class="work-head">
+      <h2 id="work-title">The work, at a glance</h2>
+      <div class="filters" id="filters" role="group" aria-label="Filter the work"></div>
+    </div>
     <div id="gallery"></div>
   </section>
 
   <section class="wrap" id="services" aria-labelledby="services-title">
-    <h2 id="services-title">What you can order</h2>
+    <div>
+      <p class="eyebrow">Services</p>
+      <h2 id="services-title">What you can order</h2>
+    </div>
     <dl>
       <div><dt>Product demo</dt><dd>Your app or website in action: taps, typing, notifications and results, without a screen recording.</dd></div>
       <div><dt>Kinetic type</dt><dd>A headline, quote or launch line where the words do the moving.</dd></div>
@@ -44,7 +77,8 @@
   <section id="request" aria-labelledby="request-title">
     <div class="wrap">
       <div class="pitch">
-        <h2 id="request-title" tabindex="-1">Request your piece</h2>
+        <p class="eyebrow">Contact</p>
+        <h2 id="request-title" tabindex="-1">Start a project</h2>
         <p>Describe the idea in a few sentences. The quote depends on your brief.</p>
         <figure id="reference" hidden><canvas role="img"></canvas><figcaption></figcaption></figure>
       </div>
@@ -70,20 +104,27 @@
         <label class="field">Email <input name="Email" type="email" autocomplete="email" required></label>
         <label class="field">Deadline (optional) <input name="Deadline" placeholder="e.g. end of March"></label>
         <label class="field">Budget (optional) <input name="Budget" placeholder="A rough range is fine"></label>
-        <button class="btn full" type="submit">Send request</button>
+        <button class="btn light big full" type="submit">Send request</button>
       </form>
 
       <div id="result" tabindex="-1" hidden>
         <h3>Demo form: nothing was sent</h3>
         <p>This form isn’t connected to an inbox yet. This is the request it would send:</p>
         <dl></dl>
-        <button class="btn" type="button" id="edit">Back to the form</button>
+        <button class="btn light" type="button" id="edit">Back to the form</button>
       </div>
     </div>
   </section>
 </main>
+
+<footer class="wrap">
+  <span class="logo"><span class="mark" aria-hidden="true">mc</span>mcagency</span>
+  <span>Motion design studio · © 2026</span>
+</footer>
+
 <script src="works.js"></script>
 <script src="player.js"></script>
-<script src="request.js"></script>
+<script src="hero.js"></script>
+<script src="site.js"></script>
 </body>
 </html>

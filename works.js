@@ -391,7 +391,7 @@ const WORKS = (() => {
 
   const wide = 16 / 9, tall = 4 / 5;
   return [
-    { title: 'Kinetic type', type: 'Kinetic type', ratio: wide, dur: 4.8, still: 1.9, draw: kinetic, alt: 'The words “make frames move, repeat” slam onto the screen one by one' },
+    { title: 'Make frames move', type: 'Kinetic type', ratio: wide, dur: 4.8, still: 1.9, draw: kinetic, alt: 'The words “make frames move, repeat” slam onto the screen one by one' },
     { title: 'Notifications', type: 'Product demo', ratio: tall, dur: 6, still: 1.2, draw: notes, alt: 'Phone notifications stack up on a lock screen' },
     { title: 'Elastic type', type: 'Kinetic type', ratio: 1, dur: 5, still: 1, draw: stretch, alt: 'The letters of “Europe” stretch and squeeze' },
     { title: 'Halftone liquid', type: 'Character or pattern', ratio: wide, dur: 9, still: 2, draw: halftone, alt: 'Blobs made of dots merge and separate' },
