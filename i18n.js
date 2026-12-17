@@ -17,7 +17,7 @@ const I18N = (() => {
       'reels.eyebrow': 'Real projects', 'reels.h2': 'Map animations from our channels', 'reels.lead': 'Made for the AvropadaSən and BenAvrupadayım channels: maps, routes and numbers that tell the story.',
       'cta.h2': 'Have an idea for a loop?', 'cta.p': 'Tell us about it and we’ll prepare a quote for your brief.', 'cta.btn': 'Contact us',
 
-      'work.title': 'Our work · mcagency', 'work.eyebrow': '25 pieces in the portfolio', 'work.h1': 'Our work',
+      'work.title': 'Our work · mcagency', 'work.eyebrow': '26 pieces in the portfolio', 'work.h1': 'Our work',
       'work.lead': 'Videos from our own channels and short loops made in code. Every piece can be made again in your brand’s colours and words.',
       'loops.eyebrow': 'Loops', 'loops.h2': 'Motion made in code',
       'work.filters': 'Filter the work', 'work.allf': 'All', 'card.ask': 'Request',
@@ -64,7 +64,7 @@ const I18N = (() => {
       'reels.eyebrow': 'Real layihələr', 'reels.h2': 'Kanallarımızdan xəritə animasiyaları', 'reels.lead': 'AvropadaSən və BenAvrupadayım kanalları üçün hazırladıqlarımız: hekayəni danışan xəritələr, marşrutlar və rəqəmlər.',
       'cta.h2': 'Animasiya ideyanız var?', 'cta.p': 'Bizə yazın, briefinizə uyğun qiymət təklifi hazırlayaq.', 'cta.btn': 'Bizimlə əlaqə',
 
-      'work.title': 'İşlərimiz · mcagency', 'work.eyebrow': 'Portfolioda 25 iş', 'work.h1': 'İşlərimiz',
+      'work.title': 'İşlərimiz · mcagency', 'work.eyebrow': 'Portfolioda 26 iş', 'work.h1': 'İşlərimiz',
       'work.lead': 'Öz kanallarımız üçün hazırladığımız videolar və kodla qurulmuş qısa animasiyalar. Hər birini brendinizin rəng və sözləri ilə yenidən hazırlaya bilərik.',
       'loops.eyebrow': 'Animasiyalar', 'loops.h2': 'Kodla hazırlanmış motion',
       'work.filters': 'İşləri süzgəcdən keçir', 'work.allf': 'Hamısı', 'card.ask': 'Sifariş et',
@@ -102,6 +102,7 @@ const I18N = (() => {
       'w.elastic-type.title': 'Elastik şrift', 'w.elastic-type.alt': '“Europe” sözünün hərfləri dartılıb sıxılır',
       'w.halftone-liquid.title': 'Nöqtəli maye', 'w.halftone-liquid.alt': 'Nöqtələrdən yaranan damlalar birləşib ayrılır',
       'w.growing-chart.title': 'Böyüyən qrafik', 'w.growing-chart.alt': 'Sütunlu qrafik böyüyür, sayğac artır',
+      'w.open-server.title': 'Açıq server', 'w.open-server.alt': 'Dünyanın hər yerindən serverə giriş cəhdləri uçur, sonra firewall qalxanı portu bağlayır',
       'w.flight-map.title': 'Uçuş xəritəsi', 'w.flight-map.alt': 'Qlobusda Bakıdan Avropa şəhərlərinə marşrutlar çəkilir',
       'w.endless-stairs.title': 'Sonsuz pilləkən', 'w.endless-stairs.alt': 'Top bitməyən pilləkənlə aşağı tullanır',
       'w.woven-carpet.title': 'Toxunan xalça', 'w.woven-carpet.alt': 'Xalça naxışı mərkəzdən kənara toxunur',

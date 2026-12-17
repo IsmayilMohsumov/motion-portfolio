@@ -1,4 +1,4 @@
-// 15 motion. Hər iş: draw(c, t, W, H), t saniyə ilə (0..dur), en həmişə 1000 vahiddir.
+// 16 motion. Hər iş: draw(c, t, W, H), t saniyə ilə (0..dur), en həmişə 1000 vahiddir.
 const WORKS = (() => {
   const C = {
     blue: '#2B3BFF', tomato: '#FF4B2E', lime: '#E3F24B', pink: '#FFB3D1',
@@ -389,8 +389,73 @@ const WORKS = (() => {
     });
   }
 
+
+  // ---------- 16. Açıq server: dünyanın hər yerindən serverə giriş cəhdləri, sonra firewall bağlayır
+  const ORIG = (() => { const r = rng(42); return Array.from({ length: 64 }, () => [lerp(-50, 70, r()), r() * 360, r()]); })();
+  function openServer(c, t, W, H) {
+    fill(c, '#070b1a', W, H);
+    const R = 520, cx = W / 2, cy = H - 150, yaw = 0.35 * sin((t / 10) * TAU), tilt = 0.32;
+    const proj = ([x, y, z]) => {
+      const x1 = x * cos(yaw) - z * sin(yaw), z1 = x * sin(yaw) + z * cos(yaw);
+      return [cx + R * x1, cy - R * (y * cos(tilt) - z1 * sin(tilt)), y * sin(tilt) + z1 * cos(tilt)];
+    };
+    const halo = c.createRadialGradient(cx, cy, R * 0.7, cx, cy, R * 1.35); halo.addColorStop(0, 'rgba(56,120,255,.35)'); halo.addColorStop(1, 'rgba(56,120,255,0)');
+    c.fillStyle = halo; circle(c, cx, cy, R * 1.35);
+    const g = c.createRadialGradient(cx - 120, cy - 200, 40, cx, cy, R); g.addColorStop(0, '#1d2f7a'); g.addColorStop(1, '#0b1238');
+    c.fillStyle = g; circle(c, cx, cy, R);
+    c.fillStyle = '#7f95ff';
+    for (let la = -80; la <= 80; la += 5) {
+      const n = max(1, Math.round(64 * cos((la * PI) / 180)));
+      for (let k = 0; k < n; k++) { const [x, y, z] = proj(vec(la, (k / n) * 360)); if (z > 0) { c.globalAlpha = 0.12 + 0.5 * z; circle(c, x, y, 3); } }
+    }
+    c.globalAlpha = 1;
+    const sx = cx, sy = cy - R + 10, shield = back(seg(t, 6.9, 7.5)), closed = t > 7.1;
+    const ring = 150 * clamp(shield, 0, 1.2);
+    // Giriş cəhdləri: hər nöqtə 2,5 saniyədə bir "atəş" edir (10 saniyəlik dövrə tam sığır).
+    ORIG.forEach(([la, lo, f]) => {
+      const [ox, oy, oz] = proj(vec(la, lo)); if (oz < 0.15) return;
+      const p = mod(t / 2.5 + f, 1), born = t - p * 2.5;
+      if (born < 0.2 || born > 8.2) return;
+      const blocked = born + 1.1 > 7.1, mx = (ox + sx) / 2, my = min(oy, sy) - 220;
+      const at = (u) => [(1 - u) ** 2 * ox + 2 * (1 - u) * u * mx + u * u * sx, (1 - u) ** 2 * oy + 2 * (1 - u) * u * my + u * u * sy];
+      const u = clamp(p / 0.44);
+      let stop = 1;
+      if (blocked) { const [ex, ey] = at(u); if (hypot(ex - sx, ey - sy) < ring) stop = u; }
+      c.strokeStyle = blocked ? 'rgba(227,242,75,.6)' : 'rgba(255,75,46,.75)'; c.lineWidth = 4.5; c.lineCap = 'round';
+      c.beginPath(); for (let k = 0; k <= 24; k++) { const v = max(0, u - 0.35) + (min(u, stop) - max(0, u - 0.35)) * (k / 24); const [x, y] = at(v); k ? c.lineTo(x, y) : c.moveTo(x, y); } c.stroke();
+      c.fillStyle = '#ff8a6b'; circle(c, ox, oy, 9 * (1 - p));
+      const [hx, hy] = at(min(u, stop)); c.fillStyle = blocked ? C.lime : C.tomato;
+      if (u < 1) circle(c, hx, hy, 9);
+      if (blocked && stop < 1) { c.globalAlpha = 1 - seg(p, 0.3, 0.6); c.strokeStyle = C.lime; c.lineWidth = 3; c.beginPath(); c.arc(hx, hy, 8 + 40 * seg(p, 0.2, 0.6), 0, TAU); c.stroke(); c.globalAlpha = 1; }
+    });
+    // Server
+    c.fillStyle = 'rgba(0,0,0,.35)'; c.beginPath(); c.ellipse(sx, sy + 8, 110, 22, 0, 0, TAU); c.fill();
+    c.fillStyle = '#d9dde8'; box(c, sx - 80, sy - 190, 160, 196, 16);
+    for (let k = 0; k < 3; k++) {
+      const y = sy - 176 + k * 60; c.fillStyle = '#1a2033'; box(c, sx - 66, y, 132, 48, 8);
+      const on = closed ? 1 : 0.5 + 0.5 * sin(t * 14 + k * 2);
+      c.fillStyle = closed ? C.lime : C.tomato; c.globalAlpha = 0.35 + 0.65 * on; circle(c, sx + 44, y + 24, 7); c.globalAlpha = 1;
+      c.fillStyle = '#3b4560'; for (let b = 0; b < 4; b++) box(c, sx - 52 + b * 16, y + 14, 8, 20, 3);
+    }
+    if (shield > 0) { c.globalAlpha = 0.12 * clamp(shield); c.fillStyle = C.lime; circle(c, sx, sy - 90, ring); c.globalAlpha = clamp(shield); c.strokeStyle = C.lime; c.lineWidth = 6; c.beginPath(); c.arc(sx, sy - 90, ring, 0, TAU); c.stroke(); c.globalAlpha = 1; }
+    // Port nişanı
+    const label = closed ? 'PORT 22 · CLOSED' : 'PORT 22 · OPEN';
+    font(c, 34, 800); const lw = c.measureText(label).width + 48;
+    c.fillStyle = closed ? C.lime : C.tomato; box(c, sx - lw / 2, sy - 268, lw, 58, 29);
+    c.fillStyle = closed ? C.ink : '#fff'; text(c, label, sx, sy - 228, 'center');
+    // Sayğac
+    const n = floor(12480 * out(seg(t, 0.3, 7.1)));
+    c.fillStyle = '#8b93ad'; font(c, 34, 700); text(c, 'LOGIN ATTEMPTS', 80, 104);
+    c.fillStyle = '#fff'; font(c, 120, 900); text(c, n.toLocaleString('en-US'), 74, 224);
+    c.fillStyle = closed ? C.lime : C.tomato; font(c, 34, 700); text(c, closed ? 'Firewall on · 0 getting in' : 'Bots found it in 4 minutes', 80, 276);
+    // Dövrün əvvəli və sonu yumşaq keçid
+    const veil = max(1 - seg(t, 0, 0.45), seg(t, 9.4, 10));
+    if (veil > 0) { c.globalAlpha = veil; fill(c, '#070b1a', W, H); c.globalAlpha = 1; }
+  }
+
   const wide = 16 / 9, tall = 4 / 5;
   return [
+    { title: 'Open server', type: 'Data or map', ratio: tall, dur: 10, still: 5.5, draw: openServer, alt: 'Login attempts from all over the globe fly into a server until a firewall shield closes the port' },
     { title: 'Make frames move', type: 'Kinetic type', ratio: wide, dur: 4.8, still: 1.9, draw: kinetic, alt: 'The words “make frames move, repeat” slam onto the screen one by one' },
     { title: 'Notifications', type: 'Product demo', ratio: tall, dur: 6, still: 1.2, draw: notes, alt: 'Phone notifications stack up on a lock screen' },
     { title: 'Elastic type', type: 'Kinetic type', ratio: 1, dur: 5, still: 1, draw: stretch, alt: 'The letters of “Europe” stretch and squeeze' },
