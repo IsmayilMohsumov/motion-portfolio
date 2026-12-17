@@ -17,7 +17,7 @@ const I18N = (() => {
       'reels.eyebrow': 'Real projects', 'reels.h2': 'Map animations from our channels', 'reels.lead': 'Made for the AvropadaSən and BenAvrupadayım channels: maps, routes and numbers that tell the story.',
       'cta.h2': 'Have an idea for a loop?', 'cta.p': 'Tell us about it and we’ll prepare a quote for your brief.', 'cta.btn': 'Contact us',
 
-      'work.title': 'Our work · mcagency', 'work.eyebrow': '26 pieces in the portfolio', 'work.h1': 'Our work',
+      'work.title': 'Our work · mcagency', 'work.eyebrow': '27 pieces in the portfolio', 'work.h1': 'Our work',
       'work.lead': 'Videos from our own channels and short loops made in code. Every piece can be made again in your brand’s colours and words.',
       'loops.eyebrow': 'Loops', 'loops.h2': 'Motion made in code',
       'work.filters': 'Filter the work', 'work.allf': 'All', 'card.ask': 'Request',
@@ -47,7 +47,7 @@ const I18N = (() => {
       'result.h3': 'Thank you, your request was sent', 'result.p': 'We’ll reply to your email soon. This is what you sent:', 'result.back': 'Send another request',
 
       'type.product': 'Product demo', 'type.kinetic': 'Kinetic type', 'type.data': 'Data or map', 'type.character': 'Character or pattern', 'type.design': 'Custom design for companies', 'type.video': 'Video editing', 'type.other': 'Something else',
-      'r.language-guides': 'Language guides promo', 'r.who-uses-the-euro': 'Who uses the euro', 'r.zabka-map': 'Żabka and BİM on the map', 'r.german-place-names': 'German place names', 'r.minimum-wage-map': 'Minimum wage across Europe', 'r.ford-1963-route': 'Ford’s 1963 route', 'r.five-signs-map': 'Turks across Europe', 'r.where-brands-come-from': 'Where brands come from', 'r.what-100-euros-buys': 'What 100 euros buys', 'r.find-the-city': 'Find the city quiz',
+      'r.kettle-descaling-3d': 'Descaling a kettle in 3D', 'r.language-guides': 'Language guides promo', 'r.who-uses-the-euro': 'Who uses the euro', 'r.zabka-map': 'Żabka and BİM on the map', 'r.german-place-names': 'German place names', 'r.minimum-wage-map': 'Minimum wage across Europe', 'r.ford-1963-route': 'Ford’s 1963 route', 'r.five-signs-map': 'Turks across Europe', 'r.where-brands-come-from': 'Where brands come from', 'r.what-100-euros-buys': 'What 100 euros buys', 'r.find-the-city': 'Find the city quiz',
     },
     az: {
       'nav.label': 'Əsas menyu', 'nav.home': 'mcagency, ana səhifə', 'nav.work': 'İşlərimiz', 'nav.services': 'Xidmətlər', 'nav.contact': 'Əlaqə',
@@ -64,7 +64,7 @@ const I18N = (() => {
       'reels.eyebrow': 'Real layihələr', 'reels.h2': 'Kanallarımızdan xəritə animasiyaları', 'reels.lead': 'AvropadaSən və BenAvrupadayım kanalları üçün hazırladıqlarımız: hekayəni danışan xəritələr, marşrutlar və rəqəmlər.',
       'cta.h2': 'Animasiya ideyanız var?', 'cta.p': 'Bizə yazın, briefinizə uyğun qiymət təklifi hazırlayaq.', 'cta.btn': 'Bizimlə əlaqə',
 
-      'work.title': 'İşlərimiz · mcagency', 'work.eyebrow': 'Portfolioda 26 iş', 'work.h1': 'İşlərimiz',
+      'work.title': 'İşlərimiz · mcagency', 'work.eyebrow': 'Portfolioda 27 iş', 'work.h1': 'İşlərimiz',
       'work.lead': 'Öz kanallarımız üçün hazırladığımız videolar və kodla qurulmuş qısa animasiyalar. Hər birini brendinizin rəng və sözləri ilə yenidən hazırlaya bilərik.',
       'loops.eyebrow': 'Animasiyalar', 'loops.h2': 'Kodla hazırlanmış motion',
       'work.filters': 'İşləri süzgəcdən keçir', 'work.allf': 'Hamısı', 'card.ask': 'Sifariş et',
@@ -94,7 +94,7 @@ const I18N = (() => {
       'result.h3': 'Təşəkkürlər, sorğunuz göndərildi', 'result.p': 'Tezliklə emailinizə cavab yazacağıq. Göndərdiyiniz sorğu:', 'result.back': 'Yeni sorğu göndər',
 
       'type.design': 'Şirkətlər üçün fərdi dizayn', 'type.video': 'Video montaj',
-      'r.language-guides': 'Dil bələdçiləri reklamı', 'r.who-uses-the-euro': 'Avronu kimlər istifadə edir', 'r.zabka-map': 'Xəritədə Żabka və BİM', 'r.german-place-names': 'Alman yer adları', 'r.minimum-wage-map': 'Avropada minimum maaş', 'r.ford-1963-route': 'Ford və 1963-cü il', 'r.five-signs-map': 'Avropadakı türklər', 'r.where-brands-come-from': 'Brendlər haradandır', 'r.what-100-euros-buys': '100 avroya nə alınır', 'r.find-the-city': 'Şəhəri tap viktorinası',
+      'r.kettle-descaling-3d': 'Çaydanın təmizlənməsi (3D)', 'r.language-guides': 'Dil bələdçiləri reklamı', 'r.who-uses-the-euro': 'Avronu kimlər istifadə edir', 'r.zabka-map': 'Xəritədə Żabka və BİM', 'r.german-place-names': 'Alman yer adları', 'r.minimum-wage-map': 'Avropada minimum maaş', 'r.ford-1963-route': 'Ford və 1963-cü il', 'r.five-signs-map': 'Avropadakı türklər', 'r.where-brands-come-from': 'Brendlər haradandır', 'r.what-100-euros-buys': '100 avroya nə alınır', 'r.find-the-city': 'Şəhəri tap viktorinası',
       'type.product': 'Məhsul demosu', 'type.kinetic': 'Kinetik yazı', 'type.data': 'Data və ya xəritə', 'type.character': 'Personaj və ya naxış', 'type.other': 'Başqa bir şey',
 
       'w.make-frames-move.title': 'Kadrları hərəkətə gətir', 'w.make-frames-move.alt': '“Make frames move, repeat” sözləri bir-bir ekrana çırpılır',

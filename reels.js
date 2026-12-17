@@ -1,6 +1,7 @@
 // Kanallardan real videolar (media/*.mp4, səssiz, qısa). gallery.js onları animasiyalarla bir qalereyada göstərir.
 // Video yalnız ekranda görünəndə yüklənir və oynayır.
 const REELS = [
+  { id: 'kettle-descaling-3d', channel: '3D', typeKey: 'product' },
   { id: 'language-guides', channel: 'AvropadaSən', typeKey: 'product', ratio: '16 / 9' },
   { id: 'who-uses-the-euro', channel: 'AvropadaSən', typeKey: 'data' },
   { id: 'zabka-map', channel: 'BenAvrupadayım', typeKey: 'data' },
@@ -14,7 +15,7 @@ const REELS = [
 ].map((r) => ({ ratio: '9 / 16', ...r, video: true }));
 
 const REEL_VIDEO = (() => {
-  const V = '1797346447';
+  const V = '1797500000';
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const seen = new IntersectionObserver((entries) => entries.forEach(({ target, isIntersecting }) => {
     if (isIntersecting) { if (!target.src) target.src = target.dataset.src; target.play().catch(() => {}); }
