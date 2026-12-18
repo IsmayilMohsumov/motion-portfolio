@@ -4,10 +4,10 @@
 //   i18n.js: 'skill.name'   → skill-in adı (EN və AZ)
 //   i18n.js: 'skill.desc'   → qısa açıqlama (EN və AZ)
 // Boş qalan sahələr səhifədə boz yer tutucu kimi görünür.
-const SKILL_URL = '';
-const GUIDE_URL = '';
+const SKILL_URL = 'downloads/instagram-az-skill.zip';
+const GUIDE_URL = 'downloads/Istifade-Beledcisi.pdf';
 // Lentdə oynayan nümunə videolar (media/<id>.mp4, şaquli).
-const SKILL_REELS = ['kettle-descaling-3d', 'who-uses-the-euro', 'zabka-map', 'german-place-names', 'minimum-wage-map', 'ford-1963-route', 'five-signs-map', 'where-brands-come-from', 'what-100-euros-buys', 'find-the-city'];
+const SKILL_REELS = ['free-skill-promo', 'hook-score', 'street-animation', 'isometric-delivery', 'kettle-descaling-3d'];
 
 (() => {
   const btn = document.getElementById('skill-download');
@@ -15,7 +15,9 @@ const SKILL_REELS = ['kettle-descaling-3d', 'who-uses-the-euro', 'zabka-map', 'g
 
   // Video lenti: siyahı iki dəfə düzülür ki, sonsuz dövr kəsilməsin.
   const track = document.getElementById('skill-track');
-  const reels = SKILL_REELS.map((id) => REELS.find((r) => r.id === id)).filter(Boolean);
+  const picked = SKILL_REELS.map((id) => REELS.find((r) => r.id === id)).filter(Boolean);
+  // Qısa siyahı geniş ekranı doldurmur: lent boş qalmasın deyə təkrarlanır.
+  const reels = picked.length < 8 ? [...picked, ...picked] : picked;
   [0, 1].forEach((copy) => reels.forEach((reel) => {
     const phone = document.createElement('div');
     phone.className = 'phone';
@@ -35,5 +37,7 @@ const SKILL_REELS = ['kettle-descaling-3d', 'who-uses-the-euro', 'zabka-map', 'g
     btn.setAttribute('aria-disabled', 'true'); btn.setAttribute('role', 'link');
   }
   if (GUIDE_URL) { guide.href = GUIDE_URL; guide.hidden = false; }
-  I18N.onChange(sync); sync();
+  // Mətnlər dil seçildikdən sonra yazılır, ona görə yoxlama bir kadr sonra gedir.
+  const later = () => requestAnimationFrame(sync);
+  I18N.onChange(later); later();
 })();

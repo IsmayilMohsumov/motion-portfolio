@@ -2,6 +2,10 @@
 // Video yalnız ekranda görünəndə yüklənir və oynayır.
 const REELS = [
   { id: 'kettle-descaling-3d', channel: '3D', typeKey: 'product' },
+  { id: 'free-skill-promo', channel: 'mcagency', typeKey: 'character' },
+  { id: 'hook-score', channel: 'Motion', typeKey: 'kinetic' },
+  { id: 'street-animation', channel: 'Motion', typeKey: 'character' },
+  { id: 'isometric-delivery', channel: 'Motion', typeKey: 'product' },
   { id: 'language-guides', channel: 'AvropadaSən', typeKey: 'product', ratio: '16 / 9' },
   { id: 'who-uses-the-euro', channel: 'AvropadaSən', typeKey: 'data' },
   { id: 'zabka-map', channel: 'BenAvrupadayım', typeKey: 'data' },
@@ -15,7 +19,7 @@ const REELS = [
 ].map((r) => ({ ratio: '9 / 16', ...r, video: true }));
 
 const REEL_VIDEO = (() => {
-  const V = '1797500000';
+  const V = '1797610000';
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const seen = new IntersectionObserver((entries) => entries.forEach(({ target, isIntersecting }) => {
     if (isIntersecting) { if (!target.src) target.src = target.dataset.src; target.play().catch(() => {}); }

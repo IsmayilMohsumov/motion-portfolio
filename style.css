@@ -275,6 +275,11 @@ button[disabled] { opacity: .6; cursor: progress; }
 .ph-lines { display: grid; gap: 10px; padding-top: 4px; }
 .ph-lines span:nth-child(2) { width: 88%; } .ph-lines span:nth-child(3) { width: 55%; }
 .skill-name:not(.empty) .ph, .skill-desc:not(.empty) .ph-lines { display: none; }
+.skill-name:has([data-skill]:not(:empty)) .ph, .skill-desc:has([data-skill]:not(:empty)) .ph-lines { display: none; }
+.skill-feats { display: grid; gap: 8px; margin-top: 14px; padding: 0; list-style: none; color: #c5ccd8; font-size: .95rem; }
+.skill-feats li { position: relative; padding-left: 22px; }
+.skill-feats li::before { content: '✓'; position: absolute; left: 0; color: #5eead4; font-weight: 700; }
+.skill-check { margin-top: 14px; padding: 12px 14px; border-radius: 14px; background: rgba(255,255,255,.05); color: #c5ccd8; font-size: .9rem; }
 @keyframes shimmer { to { background-position: -200% 0; } }
 
 .inc-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); margin: var(--gap) 0 0; padding: 0; list-style: none; }
