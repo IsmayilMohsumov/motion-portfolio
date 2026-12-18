@@ -10,19 +10,19 @@
 <nav class="${page === 'home' ? '' : 'solid'}" data-i18n-attr="aria-label:nav.label">
   <div class="wrap bar">
     <a class="logo" href="index.html" data-i18n-attr="aria-label:nav.home"><span class="mark" aria-hidden="true">mc</span>mcagency</a>
-    <div class="links">${link('work.html', 'nav.work', 'work')}${link('services.html', 'nav.services', 'services')}<a class="free-link" href="index.html#free-skill" data-i18n="nav.free" data-i18n-attr="data-badge:nav.freeBadge"></a></div>
+    <div class="links">${link('work.html', 'nav.work', 'work')}${link('services.html', 'nav.services', 'services')}<a class="free-link" href="skill.html" data-i18n="nav.free"${page === 'skill' ? ' aria-current="page"' : ''} data-i18n-attr="data-badge:nav.freeBadge"></a></div>
     ${lang}
     <a class="btn light" href="contact.html" data-i18n="nav.contact"${page === 'contact' ? ' aria-current="page"' : ''}></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-i18n-attr="aria-label:nav.menu"><span></span><span></span></button>
   </div>
   <div class="menu" id="menu" hidden>
-    <div class="wrap">${link('work.html', 'nav.work', 'work')}${link('services.html', 'nav.services', 'services')}<a class="free-link" href="index.html#free-skill" data-i18n="nav.free" data-i18n-attr="data-badge:nav.freeBadge"></a>${lang}</div>
+    <div class="wrap">${link('work.html', 'nav.work', 'work')}${link('services.html', 'nav.services', 'services')}<a class="free-link" href="skill.html" data-i18n="nav.free"${page === 'skill' ? ' aria-current="page"' : ''} data-i18n-attr="data-badge:nav.freeBadge"></a>${lang}</div>
   </div>
 </nav>`);
   document.body.insertAdjacentHTML('beforeend', `
 <footer class="wrap">
   <a class="logo" href="index.html" data-i18n-attr="aria-label:nav.home"><span class="mark" aria-hidden="true">mc</span>mcagency</a>
-  <div class="foot-links">${link('work.html', 'nav.work', 'work')}${link('services.html', 'nav.services', 'services')}<a class="free-link" href="index.html#free-skill" data-i18n="nav.free" data-i18n-attr="data-badge:nav.freeBadge"></a>${link('contact.html', 'nav.contact', 'contact')}</div>
+  <div class="foot-links">${link('work.html', 'nav.work', 'work')}${link('services.html', 'nav.services', 'services')}${link('skill.html', 'nav.free', 'skill')}${link('contact.html', 'nav.contact', 'contact')}</div>
   <span data-i18n="footer.line"></span>
 </footer>`);
 

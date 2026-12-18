@@ -5,6 +5,7 @@ const I18N = (() => {
     en: {
       'nav.label': 'Main', 'nav.home': 'mcagency, home', 'nav.work': 'Our work', 'nav.services': 'Services', 'nav.contact': 'Contact',
       'nav.free': 'AI skill', 'nav.freeBadge': 'FREE',
+      'skill.title': 'Free AI skill · mcagency', 'skill.teaser': 'Skill + step-by-step PDF guide, both free.', 'skill.more': 'See the skill',
       'skill.free': 'Free', 'skill.eyebrow': 'AI skill', 'skill.h2': 'Take our AI skill. It’s on us.',
       'skill.lead': 'A free AI skill, plus a step-by-step PDF guide that shows you how to use it.', 'skill.stripLabel': 'Example videos',
       'skill.included': 'Included', 'skill.inc1': 'Skill + PDF guide.', 'skill.inc2': 'Both free.',
@@ -63,6 +64,7 @@ const I18N = (() => {
     az: {
       'nav.label': 'Əsas menyu', 'nav.home': 'mcagency, ana səhifə', 'nav.work': 'İşlərimiz', 'nav.services': 'Xidmətlər', 'nav.contact': 'Əlaqə',
       'nav.free': 'AI skill', 'nav.freeBadge': 'PULSUZ',
+      'skill.title': 'Pulsuz AI skill · mcagency', 'skill.teaser': 'Skill + addım-addım PDF bələdçi, ikisi də pulsuz.', 'skill.more': 'Skill-ə bax',
       'skill.free': 'Pulsuz', 'skill.eyebrow': 'AI skill', 'skill.h2': 'AI skill-imizi pulsuz əldə edin',
       'skill.lead': 'Pulsuz AI skill və onu necə istifadə edəcəyinizi addım-addım göstərən PDF bələdçi.', 'skill.stripLabel': 'Nümunə videolar',
       'skill.included': 'Daxildir', 'skill.inc1': 'Skill + PDF bələdçi.', 'skill.inc2': 'İkisi də pulsuz.',
