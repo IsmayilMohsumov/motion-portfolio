@@ -289,6 +289,8 @@ button[disabled] { opacity: .6; cursor: progress; }
 .inc-steps p { margin-top: 6px; color: var(--muted); }
 
 .skill-get { display: grid; justify-items: center; margin-top: clamp(36px, 4vw, 56px); text-align: center; }
+.skill-get.top { margin-top: 28px; }
+.skill-get.top .skill-files { margin-bottom: 16px; }
 .skill-files { display: flex; gap: 10px; margin-bottom: 22px; }
 .skill-files span { padding: 8px 14px; border: 1px solid var(--line-2); border-radius: 10px; font: 500 .8rem var(--mono); color: var(--cyan); }
 .skill-files .pdf { color: #ff8a7a; }
