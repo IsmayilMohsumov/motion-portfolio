@@ -4,6 +4,11 @@ const I18N = (() => {
   const D = {
     en: {
       'nav.label': 'Main', 'nav.home': 'mcagency, home', 'nav.work': 'Our work', 'nav.services': 'Services', 'nav.contact': 'Contact',
+      'nav.free': 'AI skill', 'nav.freeBadge': 'FREE',
+      'skill.free': 'Free', 'skill.eyebrow': 'AI skill', 'skill.h2': 'Take our AI skill. It’s on us.',
+      'skill.nameLabel': 'Skill', 'skill.name': '', 'skill.desc': '',
+      'skill.p1': '100% free, no payment', 'skill.p2': 'Built and used in our own studio', 'skill.p3': 'Use it in your own projects',
+      'skill.btn': 'Download for free', 'skill.price': '€0 · Free', 'skill.soon': 'The download opens very soon.', 'skill.stamp': 'Free',
       'nav.menu': 'Menu', 'nav.lang': 'Language', 'skip': 'Skip to content',
       'footer.line': 'Motion design studio · © 2026',
 
@@ -51,6 +56,11 @@ const I18N = (() => {
     },
     az: {
       'nav.label': 'Əsas menyu', 'nav.home': 'mcagency, ana səhifə', 'nav.work': 'İşlərimiz', 'nav.services': 'Xidmətlər', 'nav.contact': 'Əlaqə',
+      'nav.free': 'AI skill', 'nav.freeBadge': 'PULSUZ',
+      'skill.free': 'Pulsuz', 'skill.eyebrow': 'AI skill', 'skill.h2': 'AI skill-imizi pulsuz əldə edin',
+      'skill.nameLabel': 'Skill', 'skill.name': '', 'skill.desc': '',
+      'skill.p1': '100% pulsuz, heç bir ödəniş yoxdur', 'skill.p2': 'Öz studiyamızda hazırlayıb istifadə edirik', 'skill.p3': 'Öz layihələrinizdə istifadə edin',
+      'skill.btn': 'Pulsuz yüklə', 'skill.price': '0 € · Pulsuz', 'skill.soon': 'Yükləmə çox tezliklə açılacaq.', 'skill.stamp': 'Pulsuz',
       'nav.menu': 'Menyu', 'nav.lang': 'Dil', 'skip': 'Məzmuna keç',
       'footer.line': 'Motion dizayn studiyası · © 2026',
 
